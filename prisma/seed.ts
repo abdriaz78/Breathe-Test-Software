@@ -55,28 +55,28 @@ async function main() {
       name: "SIBO — Glucose",
       defaultSubstrate: "Glucose",
       defaultDose: "75 g glucose in 250 mL water",
-      interpretationRules: { h2RiseFromBaselinePpm: 20, ch4AbsolutePpm: 10 },
+      interpretationRules: { h2RiseFromBaselinePpm: 12, ch4AbsolutePpm: 12, combinedRiseFromBaselinePpm: 12 },
     },
     {
       key: "SIBO_LACTULOSE",
       name: "SIBO — Lactulose",
       defaultSubstrate: "Lactulose",
       defaultDose: "15 ml lactulose",
-      interpretationRules: { h2RiseFromBaselinePpm: 20, ch4AbsolutePpm: 10 },
+      interpretationRules: { h2RiseFromBaselinePpm: 20, ch4AbsolutePpm: 12, combinedRiseFromBaselinePpm: 15 },
     },
     {
       key: "LACTOSE_MALABSORPTION",
       name: "Lactose Malabsorption",
       defaultSubstrate: "Lactose",
       defaultDose: "25 g lactose in 250 mL water",
-      interpretationRules: { h2RiseFromBaselinePpm: 20, combinedRiseFromBaselinePpm: 15 },
+      interpretationRules: { h2RiseFromBaselinePpm: 20, ch4AbsolutePpm: 12, combinedRiseFromBaselinePpm: 15 },
     },
     {
       key: "FRUCTOSE_MALABSORPTION",
       name: "Fructose Malabsorption",
       defaultSubstrate: "Fructose",
       defaultDose: "25 g fructose in 250 mL water",
-      interpretationRules: { h2RiseFromBaselinePpm: 20, combinedRiseFromBaselinePpm: 15 },
+      interpretationRules: { h2RiseFromBaselinePpm: 20, ch4AbsolutePpm: 12, combinedRiseFromBaselinePpm: 15 },
     },
   ];
 
